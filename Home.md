@@ -12,11 +12,6 @@ AstroAnimate is a game based app that interactively teaches beginner programmers
 
 - List of user stories for each feature and their respective acceptance criteria
 
-## [Database Schema]
-- [Database Schema](https://github.com/ChadCalcote/ariannalillie/AstroAnimate/Database-Schema)
-
-- Schema of the PostgresQL database
-
 ## [Components]
 - [Components](https://github.com/ariannalillie/AstroAnimate/wiki/Components)
 
