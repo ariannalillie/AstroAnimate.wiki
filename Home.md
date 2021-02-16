@@ -1,6 +1,6 @@
 # Welcome to the AstroAnimate Wiki!
 
-AstroAnimate is a game based app that interactively teaches beginner programmers and web designers 2D and 3D css transitions.
+AstroAnimate is a game based app that interactively teaches beginner programmers and web designers CSS animations.
 
 ## [MVP Feature List] 
 - [MVP-Feature-List](https://github.com/ariannalillie/AstroAnimate/wiki/MVP-Feature-List)
